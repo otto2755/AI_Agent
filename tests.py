@@ -1,11 +1,14 @@
 from functions.get_files_info import get_files_info
 from functions.get_file_content import get_file_content
 from functions.write_file import write_file
+from functions.run_python import run_python_files
 
 def test():
-    print(write_file("calculator", "lorem.txt", "wait, this isn't lorem ipsum") + "\n")
-    print(write_file("calculator", "pkg/morelorem.txt", "lorem ipsum dolor sit amet") + "\n")
-    print(write_file("calculator", "/tmp/temp.txt", "this should not be allowed") + "\n")
+    print(run_python_files("calculator", "main.py") + "\n")
+    print(run_python_files("calculator", "main.py", ["3 + 5"]) + "\n")
+    print(run_python_files("calculator", "tests.py") + "\n")
+    print(run_python_files("calculator", "../main.py") + "\n")
+    print(run_python_files("calculator", "nonexistent.py") + "\n")
 
 
 if __name__ == "__main__":
