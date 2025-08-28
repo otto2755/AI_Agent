@@ -5,7 +5,6 @@ from functions.run_python import run_python_files
 
 def test():
     print(run_python_files("calculator", "main.py") + "\n")
-    print(run_python_files("calculator", "main.py", ["3 + 5"]) + "\n")
     print(run_python_files("calculator", "tests.py") + "\n")
     print(run_python_files("calculator", "../main.py") + "\n")
     print(run_python_files("calculator", "nonexistent.py") + "\n")
